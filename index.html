@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKT Push Supermarket Inventory Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>SKT Push Supermarket Inventory Management System</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Inventory Overview</h2>
+            <div id="inventory-list">
+                <!-- Inventory items will be dynamically loaded here -->
+            </div>
+        </section>
+        <section>
+            <h2>Add New Item</h2>
+            <form id="add-item-form">
+                <input type="text" name="item-name" placeholder="Item Name" required>
+                <input type="number" name="item-quantity" placeholder="Quantity" required min="1">
+                <button type="submit">Add Item</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 SKT Push Supermarket</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
